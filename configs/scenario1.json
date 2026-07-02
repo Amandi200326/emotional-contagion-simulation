@@ -1,0 +1,11 @@
+{
+    "name": "Baseline Scenario",
+    "description": "Default simulation with balanced parameters",
+    "world_size": [20, 20],
+    "num_peeps": 20,
+    "num_actors": 2,
+    "num_items": 4,
+    "num_events": 2,
+    "simulation_steps": 100,
+    "emotions": ["happiness", "sadness", "fear"]
+}

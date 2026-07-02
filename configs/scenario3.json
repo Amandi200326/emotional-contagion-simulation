@@ -1,0 +1,10 @@
+{
+    "name": "Frequent Events Scenario",
+    "description": "Testing impact of frequent emotional triggers",
+    "world_size": [25, 25],
+    "num_peeps": 20,
+    "num_actors": 4,
+    "num_items": 8,
+    "num_events": 5,
+    "simulation_steps": 100
+}

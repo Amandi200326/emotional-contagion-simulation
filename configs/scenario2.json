@@ -1,0 +1,10 @@
+{
+    "name": "High Population Density",
+    "description": "Testing emotional contagion in crowded environment",
+    "world_size": [15, 15],
+    "num_peeps": 50,
+    "num_actors": 2,
+    "num_items": 4,
+    "num_events": 2,
+    "simulation_steps": 100
+}
